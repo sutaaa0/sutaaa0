@@ -24,7 +24,7 @@
 ## About Me
 
 - 💻 Fullstack Developer with a passion for building web and mobile applications.
-- 👨‍🎓 12th-grade student majoring in Software Engineering.
+- 👨‍🎓 Graduate of a Vocational High School, majoring in Software Engineering.
 - 🎯 Goal-oriented with a strong focus on web and mobile development.
 
 ---
